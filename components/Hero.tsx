@@ -83,7 +83,7 @@ export const Hero: React.FC<HeroProps> = ({ onNavigate, onBookNow }) => {
                   onClick={onBookNow}
                   className="px-8 py-4 bg-teal-700 hover:bg-teal-600 text-white font-semibold rounded-lg shadow-lg transition-transform transform hover:-translate-y-0.5 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-teal-500 focus:ring-offset-teal-900"
                 >
-                  Book Consultation
+                  Book Consultation Today
                 </button>
                 <button 
                   onClick={() => onNavigate(PageView.SERVICES)}
